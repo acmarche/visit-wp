@@ -73,6 +73,7 @@ inspiration:
   home: 'Inspirations'
 local:
   products: 'Produits locaux'
+  shops: 'Commerces'
 menu:
   categories: 'Catégories'
   close: 'Fermer le menu'
