@@ -143,7 +143,7 @@ skip:
   to:
     content: 'Skip to content'
 twinning:
-  description: "Marche-en-Famenne has been twinned with Leopoldsburg\nsince 6 September 2026."
+  description: 'Twin towns since 6 September 2026'
   title: 'Twin town'
 url:
   back: 'Back to'
