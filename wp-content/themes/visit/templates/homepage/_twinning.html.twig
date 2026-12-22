@@ -46,30 +46,8 @@
             {{ 'twinning.title'|trans }}
         </h2>
         <span class="block h-1 w-16 rounded-full bg-cta-light mx-auto mt-4 mb-6" aria-hidden="true"></span>
-        <p class="text-lg leading-relaxed text-body max-w-[60ch] mx-auto mb-8 text-pretty">
-            {{ 'twinning.description'|trans }}
+        <p class="text-lg leading-relaxed text-body max-w-[60ch] mx-auto text-pretty">
+            {{ 'twinning.description'|trans|nl2br }}
         </p>
-
-        <a href="https://www.visitleopoldsburg.be"
-           target="_blank"
-           rel="noopener noreferrer"
-           class="group inline-flex items-center gap-2 min-h-12
-                  rounded-full bg-cta-deep px-7 py-3
-                  text-base font-semibold text-white
-                  shadow-md hover:shadow-lg hover:brightness-90
-                  motion-safe:hover:-translate-y-0.5 active:translate-y-0
-                  transition-[filter,transform,box-shadow] duration-200
-                  focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta-deep focus-visible:ring-offset-2">
-            {{ 'twinning.cta'|trans }}
-            <span class="sr-only">({{ 'twinning.new_tab'|trans }})</span>
-            {# Tabler icon: external-link #}
-            <svg class="size-5 motion-safe:group-hover:translate-x-0.5 motion-safe:group-hover:-translate-y-0.5 transition-transform duration-200"
-                 xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6"/>
-                <path d="M11 13l9 -9"/>
-                <path d="M15 4h5v5"/>
-            </svg>
-        </a>
     </div>
 </section>

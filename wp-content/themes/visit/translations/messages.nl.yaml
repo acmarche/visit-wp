@@ -143,9 +143,7 @@ skip:
   to:
     content: 'Ga naar inhoud'
 twinning:
-  cta: 'Ontdek Leopoldsburg'
-  description: 'Marche-en-Famenne en Leopoldsburg zijn verbonden door een jumelage. Ontdek onze zusterstad en al haar troeven.'
-  new_tab: 'opent in een nieuw tabblad'
+  description: "Marche-en-Famenne is verbroederd met Leopoldsburg\nsinds 6 september 2026."
   title: 'Zusterstad'
 url:
   back: 'Terug naar'

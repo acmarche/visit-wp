@@ -143,9 +143,7 @@ skip:
   to:
     content: 'Skip to content'
 twinning:
-  cta: 'Discover Leopoldsburg'
-  description: 'Marche-en-Famenne and Leopoldsburg are twinned towns. Discover our sister city and everything it has to offer.'
-  new_tab: 'opens in a new tab'
+  description: "Marche-en-Famenne has been twinned with Leopoldsburg\nsince 6 September 2026."
   title: 'Twin town'
 url:
   back: 'Back to'

@@ -143,9 +143,7 @@ skip:
   to:
     content: 'Zum Inhalt springen'
 twinning:
-  cta: 'Leopoldsburg entdecken'
-  description: 'Marche-en-Famenne und Leopoldsburg sind Partnerstädte. Entdecken Sie unsere Schwesterstadt und ihre Schätze.'
-  new_tab: 'öffnet in einem neuen Tab'
+  description: "Marche-en-Famenne ist mit Leopoldsburg verschwistert\nseit dem 6. September 2026."
   title: 'Partnerstadt'
 url:
   back: 'Zurück zu'
