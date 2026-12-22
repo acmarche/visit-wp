@@ -143,8 +143,7 @@ skip:
   to:
     content: 'Zum Inhalt springen'
 twinning:
-  description: 'Partnerstädte seit dem 6. September 2026'
-  title: 'Partnerstadt'
+  title: 'Partnerstädte seit dem 6. September 2026'
 url:
   back: 'Zurück zu'
   back_home: 'Zurück zur Startseite'

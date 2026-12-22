@@ -143,8 +143,7 @@ skip:
   to:
     content: 'Ga naar inhoud'
 twinning:
-  description: 'Zustersteden sinds 6 september 2026'
-  title: 'Zusterstad'
+  title: 'Zustersteden sinds 6 september 2026'
 url:
   back: 'Terug naar'
   back_home: 'Terug naar start'

@@ -143,8 +143,7 @@ skip:
   to:
     content: 'Aller au contenu'
 twinning:
-  description: 'Villes jumelées depuis le 06 septembre 2026'
-  title: 'Ville jumelée'
+  title: 'Villes jumelées depuis le 06 septembre 2026'
 url:
   back: 'Retour à'
   back_home: 'Retour à l''accueil'

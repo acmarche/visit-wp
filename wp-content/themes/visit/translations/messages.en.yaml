@@ -143,8 +143,7 @@ skip:
   to:
     content: 'Skip to content'
 twinning:
-  description: 'Twin towns since 6 September 2026'
-  title: 'Twin town'
+  title: 'Twin towns since 6 September 2026'
 url:
   back: 'Back to'
   back_home: 'Back to home'
