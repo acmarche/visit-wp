@@ -2,7 +2,7 @@
     <h4 class="font-montserrat-medium text-caractere text-md">{{ 'article.share'|trans}}</h4>
     <div class="mt-4 flex h-8 gap-2" x-init="currentUrl='{{ currentUrl() }}'">
         <a
-                class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-caractere text-white hover:bg-cta-light transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-cta-light focus-visible:ring-offset-2"
+                class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-caractere text-white hover:bg-cta-coral-deep transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-cta-deep focus-visible:ring-offset-2"
                 href="http://www.facebook.com/sharer.php?u={{ currentUrl() }}"
                 aria-label="Facebook"
                 target="_blank"
@@ -16,7 +16,7 @@
         </a>
         <button
                 type="button"
-                class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-caractere text-white hover:bg-cta-light transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-cta-light focus-visible:ring-offset-2"
+                class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-caractere text-white hover:bg-cta-coral-deep transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-cta-deep focus-visible:ring-offset-2"
                 @click="copyLink"
                 aria-label="{{ 'article.copy_link'|trans|default('Copier le lien') }}"
         >
@@ -29,7 +29,7 @@
         </button>
         <button
                 type="button"
-                class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-caractere text-white hover:bg-cta-light transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-cta-light focus-visible:ring-offset-2"
+                class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-caractere text-white hover:bg-cta-coral-deep transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-cta-deep focus-visible:ring-offset-2"
                 onclick="window.print()"
                 aria-label="{{ 'article.print'|trans|default('Imprimer') }}"
         >

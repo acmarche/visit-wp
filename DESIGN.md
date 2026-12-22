@@ -3,7 +3,9 @@ name: Visit Marche
 description: Warm, place-rooted tourism destination site for Marche-en-Famenne
 colors:
   cta-teal: "#487f89"
+  cta-teal-deep: "#3d6e76"
   cta-coral: "#fd8383"
+  cta-coral-deep: "#c34f53"
   cta-green: "#16ba99"
   patrimony: "#aab7d8"
   walk: "#64966f"
@@ -61,7 +63,7 @@ spacing:
   xl: "40px"
 components:
   button-primary:
-    backgroundColor: "{colors.cta-teal}"
+    backgroundColor: "{colors.cta-teal-deep}"
     textColor: "{colors.surface}"
     rounded: "{rounded.full}"
     padding: "12px 24px"
@@ -105,8 +107,10 @@ This system explicitly rejects the generic SaaS/AI-template look (flat repeating
 A light, warm palette: a coral-and-teal accent pair for action, a band of soft pastel hues for the visitor intents, and warm-leaning neutrals for text and structure.
 
 ### Primary
-- **Famenne Teal** (#487f89): The default action and focus color. Links, primary CTAs, focus rings, icon accents. The calm, trustworthy half of the accent pair.
+- **Famenne Teal** (#487f89): The default action and focus color. Links, outlines, icon accents. The calm, trustworthy half of the accent pair.
+- **Deep Teal** (#3d6e76, `cta-deep`): Famenne Teal darkened 10% in OKLab. Use it for solid fills under white text, such as primary buttons (5.7:1), and for focus rings on light grounds. Famenne Teal under white text is 4.49:1, just under AA.
 - **Welcome Coral** (#fd8383): The warm accent. Primary-button hover, underline accents (`h-1 w-16 rounded-full`), the inset top-nav marker, highlight headings. Used to add warmth and signal interactivity, never as large fields.
+- **Deep Coral** (#c34f53, `cta-coral-deep`): Welcome Coral darkened in OKLab (same hue). Use it for any coral fill under white text, such as the search button, the newsletter button and coral hover states (4.6:1). Welcome Coral under white text is about 2.4:1, so keep it for underlines, accents and text on dark grounds. On light grounds, coral text and hover text use Deep Coral too.
 
 ### Secondary
 - **Vivid Green** (#16ba99): A brighter green reserved for occasional positive/active emphasis. Use sparingly; it is louder than the rest of the palette.
@@ -175,8 +179,8 @@ Soft and layered. Surfaces sit on a light ground and are gently lifted with diff
 
 ### Buttons
 - **Shape:** Full pill (`rounded-full`) for primary actions and icon buttons; 8px (`rounded-lg`) for wider/inline buttons.
-- **Primary:** Famenne Teal (#487f89) ground, white text, generous padding (~12px 24px).
-- **Hover / Focus:** Hover shifts toward Welcome Coral (#fd8383) or lifts opacity; focus shows a 2px coral focus ring with offset (`focus-visible:ring-2 ring-cta-light ring-offset-2`). Focus states are always visible (WCAG 2.1 AA).
+- **Primary:** Deep Teal (#3d6e76, `bg-cta-deep`) ground, white text, generous padding (~12px 24px).
+- **Hover / Focus:** Hover shifts toward Deep Coral (#c34f53) when the label is white, or darkens (`brightness-90`); focus shows a 2px Deep Teal ring with offset on light grounds (`focus-visible:ring-2 ring-cta-deep ring-offset-2`). On dark grounds use a light ring (white on teal, coral on the navy footer), so every focus indicator holds ≥3:1 (WCAG 1.4.11). Focus states are always visible (WCAG 2.1 AA).
 - **Icon button:** 32px circle (`h-8 w-8 rounded-full`), Stone Grey/`caractere` ground, white glyph, hover to coral.
 
 ### Chips

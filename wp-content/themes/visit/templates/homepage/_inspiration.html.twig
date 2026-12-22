@@ -11,7 +11,7 @@
     <a href="{{ urlInspiration }}"
        title="{{ 'all.experiences'|trans }}"
        class="group inline-flex items-center gap-2 text-cta-dark font-semibold
-              hover:text-cta-light transition-colors duration-200
+              hover:text-cta-coral-deep transition-colors duration-200
               focus-visible:outline-none focus-visible:underline">
         {{ 'all.experiences'|trans }}
         <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform duration-200"
@@ -30,7 +30,7 @@
                   {{ key == 0 ? 'sm:col-span-2 sm:row-span-2 aspect-4/3 sm:aspect-auto sm:min-h-100' : 'aspect-4/3' }}
                   shadow-md hover:shadow-xl
                   transition-shadow duration-300
-                  focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-cta-light/50 focus-visible:ring-offset-2">
+                  focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta-deep focus-visible:ring-offset-2">
             {# Image #}
             {% if item.image %}
                 <img src="{{ item.image }}"

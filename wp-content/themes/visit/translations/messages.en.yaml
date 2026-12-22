@@ -54,6 +54,7 @@ error:
   not_found_description: 'The page you are looking for does not exist or has taken another path in the Famenne.'
   not_found_title: 'Oops! You seem lost'
   try_again: 'We couldn''t fetch the article. Please try again later.'
+  walks: 'Strolls'
 events:
   all: 'All events'
   notfound: 'Events not found'
@@ -141,6 +142,11 @@ search:
 skip:
   to:
     content: 'Skip to content'
+twinning:
+  cta: 'Discover Leopoldsburg'
+  description: 'Marche-en-Famenne and Leopoldsburg are twinned towns. Discover our sister city and everything it has to offer.'
+  new_tab: 'opens in a new tab'
+  title: 'Twin town'
 url:
   back: 'Back to'
   back_home: 'Back to home'

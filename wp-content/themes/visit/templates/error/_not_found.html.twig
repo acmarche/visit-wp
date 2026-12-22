@@ -1,72 +1,103 @@
-<section class="min-h-[80vh] bg-gradient-to-b from-slate-100 via-slate-50 to-white flex items-center justify-center py-16 px-4 mt-16">
-    <div class="max-w-2xl mx-auto text-center">
-        <!-- Animated illustration -->
-        <div class="relative mb-8">
-            <!-- Compass circle -->
-            <div class="w-40 h-40 mx-auto relative">
-                <div class="absolute inset-0 rounded-full border-4 border-slate-200 bg-white shadow-lg"></div>
-                <div class="absolute inset-2 rounded-full border-2 border-slate-100"></div>
-                <!-- Compass needle (spinning animation) -->
-                <div class="absolute inset-0 flex items-center justify-center animate-pulse">
-                    <div class="w-1 h-16 bg-gradient-to-b from-cta-dark to-slate-400 rounded-full transform -translate-y-2"></div>
+<main id="main-content">
+    <section class="bg-bglighter flex items-center justify-center py-16 sm:py-24 px-4"
+             aria-labelledby="heading-not-found">
+        <div class="w-full max-w-2xl mx-auto text-center">
+            <div class="mx-auto mb-8 grid place-items-center size-24 sm:size-28 rounded-full
+                        bg-white text-cta-deep shadow-md ring-1 ring-borderjf"
+                 aria-hidden="true">
+                {# Tabler icon: compass #}
+                <svg class="size-12 sm:size-14 -rotate-12" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+                     stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M8 16l2 -6l6 -2l-2 6l-6 2" class="fill-cta-coral-deep/15 stroke-cta-coral-deep"/>
+                    <path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"/>
+                    <path d="M12 3l0 2"/>
+                    <path d="M12 19l0 2"/>
+                    <path d="M3 12l2 0"/>
+                    <path d="M19 12l2 0"/>
+                </svg>
+            </div>
+            <h1 id="heading-not-found"
+                class="text-3xl sm:text-4xl font-bold tracking-tight leading-tight text-balance text-caractere">
+                {{ 'error.not_found_title'|trans }}
+            </h1>
+            <p class="mt-4 text-lg text-body max-w-xl mx-auto text-pretty">
+                {{ 'error.not_found_description'|trans }}
+            </p>
+            {% if message is defined and message %}
+                <p class="mt-2 text-base text-grey-dark">{{ message }}</p>
+            {% endif %}
+
+            <form role="search"
+                  action="/{{ locale }}/"
+                  class="mt-10 mx-auto max-w-xl text-left">
+                <label for="search-not-found" class="block mb-3 text-center text-base font-semibold text-caractere">
+                    {{ 'error.looking_for'|trans }}
+                </label>
+                <div class="relative">
+                    <input id="search-not-found"
+                           type="search"
+                           name="s"
+                           required
+                           placeholder="{{ 'search.placeholder'|trans }}"
+                           class="w-full rounded-full border-0 bg-white py-4 pl-6 pr-16
+                                  text-body text-lg placeholder:text-grey-dark
+                                  shadow-md ring-1 ring-borderjf
+                                  focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta-deep"/>
+                    <button type="submit"
+                            class="absolute right-2 top-1/2 -translate-y-1/2
+                                   grid place-items-center size-11 rounded-full
+                                   bg-cta-coral-deep text-white
+                                   hover:bg-cta-deep
+                                   focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta-deep focus-visible:ring-offset-2
+                                   transition-colors duration-200"
+                            aria-label="{{ 'search.name'|trans }}">
+                        <svg class="size-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-5.197-5.197m0 0A7.5 7.5 0 105.196 5.196a7.5 7.5 0 0010.607 10.607z"/>
+                        </svg>
+                    </button>
                 </div>
-                <!-- Center dot -->
-                <div class="absolute inset-0 flex items-center justify-center">
-                    <div class="w-4 h-4 rounded-full bg-cta-dark shadow-md"></div>
-                </div>
-                <!-- Cardinal directions -->
-                <span class="absolute top-3 left-1/2 -translate-x-1/2 text-xs font-bold text-slate-500">N</span>
-                <span class="absolute bottom-3 left-1/2 -translate-x-1/2 text-xs font-bold text-slate-400">S</span>
-                <span class="absolute left-3 top-1/2 -translate-y-1/2 text-xs font-bold text-slate-400">O</span>
-                <span class="absolute right-3 top-1/2 -translate-y-1/2 text-xs font-bold text-slate-400">E</span>
-            </div>
-            <!-- 404 badge -->
-            <div class="absolute -bottom-2 left-1/2 -translate-x-1/2 bg-cta-dark text-white text-2xl font-bold px-6 py-2 rounded-full shadow-lg">
-                404
-            </div>
+            </form>
+
+            <a href="/{{ locale }}/"
+               class="group mt-8 inline-flex items-center gap-2 min-h-12
+                      rounded-full bg-cta-deep px-6 py-3
+                      text-base font-semibold text-white
+                      shadow-md hover:shadow-lg hover:brightness-90
+                      transition-[filter,box-shadow] duration-200
+                      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta-deep focus-visible:ring-offset-2">
+                {# Tabler icon: home #}
+                <svg class="size-5" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12l-2 0l9 -9l9 9l-2 0"/>
+                    <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7"/>
+                    <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6"/>
+                </svg>
+                {{ 'url.back_home'|trans }}
+            </a>
+
+            {% if quickLinks is defined and quickLinks is not empty %}
+                <nav class="mt-12 border-t border-borderjf pt-8" aria-labelledby="heading-quick-links">
+                    <h2 id="heading-quick-links" class="text-base font-semibold text-caractere">
+                        {{ 'error.explore_pages'|trans }}
+                    </h2>
+                    <ul class="mt-4 flex flex-wrap justify-center gap-3">
+                        {% for link in quickLinks %}
+                            <li>
+                                <a href="{{ link.url }}"
+                                   class="inline-flex items-center gap-2 min-h-11 rounded-full
+                                          bg-white px-5 py-2 text-base font-medium text-cta-deep
+                                          ring-1 ring-borderjf shadow-sm
+                                          hover:ring-cta-deep hover:shadow-md
+                                          transition-[box-shadow] duration-200
+                                          focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta-deep focus-visible:ring-offset-2">
+                                    <i class="ti ti-{{ link.icon }} text-xl" aria-hidden="true"></i>
+                                    {{ link.key|trans }}
+                                </a>
+                            </li>
+                        {% endfor %}
+                    </ul>
+                </nav>
+            {% endif %}
         </div>
-
-        <!-- Message -->
-        <h1 class="text-3xl md:text-4xl font-extrabold text-slate-700 mb-4">
-            {{ 'error.not_found_title'|trans }}
-        </h1>
-        <p class="text-lg text-slate-500 mb-8 max-w-md mx-auto">
-            {{ 'error.not_found_description'|trans }}
-        </p>
-
-        <!-- CTA Button -->
-        <a href="/"
-           class="inline-flex items-center gap-3 bg-cta-dark hover:bg-slate-700 text-white font-semibold px-8 py-4 rounded-xl shadow-lg hover:shadow-xl motion-safe:hover:-translate-y-1 transition-all duration-300">
-            <i class="fas fa-home text-xl"></i>
-            <span>{{ 'url.back_home'|trans }}</span>
-        </a>
-
-        <!-- Quick links -->
-        <div class="mt-12 pt-8 border-t border-slate-200">
-            <p class="text-sm text-slate-400 mb-4">{{ 'error.explore_pages'|trans }}</p>
-            <div class="flex flex-wrap justify-center gap-3">
-                <a href="/administration/category/12"
-                   class="group flex items-center gap-2 px-4 py-2 bg-white rounded-lg border border-slate-200 hover:border-cta-dark hover:shadow-md transition-all duration-200">
-                    <i class="fas fa-building text-slate-400 group-hover:text-cta-dark transition-colors"></i>
-                    <span class="text-sm text-slate-600 group-hover:text-slate-800">Services communaux</span>
-                </a>
-                <a href="/tourisme/agenda-des-manifestations"
-                   class="group flex items-center gap-2 px-4 py-2 bg-white rounded-lg border border-slate-200 hover:border-cta-dark hover:shadow-md transition-all duration-200">
-                    <i class="fas fa-calendar-alt text-slate-400 group-hover:text-cta-dark transition-colors"></i>
-                    <span class="text-sm text-slate-600 group-hover:text-slate-800">Agenda</span>
-                </a>
-                <a href="https://eguichet.marche.be"
-                   class="group flex items-center gap-2 px-4 py-2 bg-white rounded-lg border border-slate-200 hover:border-cta-dark hover:shadow-md transition-all duration-200">
-                    <i class="fas fa-file-alt text-slate-400 group-hover:text-cta-dark transition-colors"></i>
-                    <span class="text-sm text-slate-600 group-hover:text-slate-800">E-Guichet</span>
-                </a>
-            </div>
-        </div>
-
-        <!-- Contact hint -->
-        <p class="mt-10 text-sm text-slate-400">
-            {{ 'error.looking_for'|trans }}
-            <a href="mailto:info@marche.be" class="text-cta-dark hover:underline">{{ 'error.contact_us'|trans }}</a>
-        </p>
-    </div>
-</section>
+    </section>
+</main>

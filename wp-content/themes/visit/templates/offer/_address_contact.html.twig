@@ -24,7 +24,7 @@
             <div class="text-sm text-caractere">
                 <span class="block font-montserrat-semi-bold text-cta-dark">{{ 'offer.phone'|trans|default('Téléphone(s)') }}</span>
                 {% for tel in offer.communication.phones %}
-                    <a href="tel:{{ tel }}" class="block hover:text-cta-light transition-colors duration-200">{{ tel }}</a>
+                    <a href="tel:{{ tel }}" class="block hover:text-cta-coral-deep transition-colors duration-200">{{ tel }}</a>
                 {% endfor %}
             </div>
         </div>
@@ -40,7 +40,7 @@
             <div class="text-sm text-caractere">
                 <span class="block font-montserrat-semi-bold text-cta-dark">{{ 'offer.email'|trans|default('Emails') }}</span>
                 {% for email in offer.communication.emails %}
-                    <a href="mailto:{{ email }}" class="block hover:text-cta-light transition-colors duration-200">{{ email }}</a>
+                    <a href="mailto:{{ email }}" class="block hover:text-cta-coral-deep transition-colors duration-200">{{ email }}</a>
                 {% endfor %}
             </div>
         </div>
@@ -56,7 +56,7 @@
             <div class="text-sm text-caractere">
                 <span class="block font-montserrat-semi-bold text-cta-dark">{{ 'offer.website'|trans|default('Site web') }}</span>
                 <a href="{{ offer.communication.website }}" target="_blank" rel="noopener noreferrer"
-                   class="hover:text-cta-light transition-colors duration-200 break-all">{{ offer.communication.website }}</a>
+                   class="hover:text-cta-coral-deep transition-colors duration-200 break-all">{{ offer.communication.website }}</a>
             </div>
         </div>
     {% endif %}

@@ -15,6 +15,7 @@ use Twig\TwigFilter;
 use Twig\TwigFunction;
 use VisitMarche\ThemeWp\Inc\LanguageRouter;
 use VisitMarche\ThemeWp\Inc\RouterPivot;
+use VisitMarche\ThemeWp\Inc\Theme;
 use WP;
 
 class Twig
@@ -85,12 +86,33 @@ class Twig
         }
     }
 
+    /**
+     * @return array<int, array{key: string, url: string, icon: string}>
+     */
+    private static function notFoundQuickLinks(): array
+    {
+        $links = [];
+        $candidates = [
+            ['agenda.name', get_category_link(Theme::CATEGORIES_AGENDA), 'calendar-event'],
+            ['error.walks', get_category_link(Theme::CATEGORY_BALADES), 'walk'],
+            ['ideas.home', ($term = get_category_by_slug('idees-sejours')) ? get_category_link($term) : '', 'bulb'],
+        ];
+        foreach ($candidates as [$key, $url, $icon]) {
+            if ($url) {
+                $links[] = ['key' => $key, 'url' => $url, 'icon' => $icon];
+            }
+        }
+
+        return $links;
+    }
+
     public static function renderNotFoundPage(string $message): void
     {
         try {
             status_header(404);
             echo self::loadTwig()->render('@Visit/error/_not_found.html.twig', [
                 'message' => $message,
+                'quickLinks' => self::notFoundQuickLinks(),
             ]);
 
             return;

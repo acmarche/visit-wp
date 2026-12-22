@@ -54,6 +54,7 @@ error:
   not_found_description: 'Die Seite, die Sie suchen, existiert nicht oder hat einen anderen Weg in der Famenne eingeschlagen.'
   not_found_title: 'Hoppla! Sie scheinen sich verirrt zu haben'
   try_again: 'Der Artikel konnte nicht abgerufen werden. Bitte versuchen Sie es später erneut.'
+  walks: 'Spaziergänge'
 events:
   all: 'Alle Veranstaltungen'
   notfound: 'Keine Veranstaltungen gefunden'
@@ -141,6 +142,11 @@ search:
 skip:
   to:
     content: 'Zum Inhalt springen'
+twinning:
+  cta: 'Leopoldsburg entdecken'
+  description: 'Marche-en-Famenne und Leopoldsburg sind Partnerstädte. Entdecken Sie unsere Schwesterstadt und ihre Schätze.'
+  new_tab: 'öffnet in einem neuen Tab'
+  title: 'Partnerstadt'
 url:
   back: 'Zurück zu'
   back_home: 'Zurück zur Startseite'

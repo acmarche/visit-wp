@@ -23,6 +23,8 @@ class LocaleHelper
         $translator->addResource('yaml', get_template_directory().'/translations/messages.fr.yaml', 'fr');
         $translator->addResource('yaml', get_template_directory().'/translations/messages.en.yaml', 'en');
         $translator->addResource('yaml', get_template_directory().'/translations/messages.nl.yaml', 'nl');
+        $translator->addResource('yaml', get_template_directory().'/translations/messages.de.yaml', 'de');
+        $translator->setFallbackLocales(['fr']);
 
         return $translator;
     }

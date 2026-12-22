@@ -10,8 +10,8 @@
                           border border-cta-dark transition-all duration-300 cursor-pointer
                           focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cta-dark"
                    :class="activeFilter === null
-                       ? 'bg-cta-dark text-white shadow-md'
-                       : 'bg-white text-cta-dark hover:bg-cta-dark hover:text-white hover:shadow-md'">
+                       ? 'bg-cta-deep text-white shadow-md'
+                       : 'bg-white text-cta-dark hover:bg-cta-deep hover:text-white hover:shadow-md'">
                     {{ 'filter.all'|trans }}
                 </a>
             </li>
@@ -25,8 +25,8 @@
                               border border-cta-dark transition-all duration-300 cursor-pointer
                               focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cta-dark"
                        :class="activeFilter === '{{ value }}'
-                           ? 'bg-cta-dark text-white shadow-md'
-                           : 'bg-white text-cta-dark hover:bg-cta-dark hover:text-white hover:shadow-md'">
+                           ? 'bg-cta-deep text-white shadow-md'
+                           : 'bg-white text-cta-dark hover:bg-cta-deep hover:text-white hover:shadow-md'">
                         {{ item.name }}
                     </a>
                 </li>

@@ -6,7 +6,7 @@
     <a href="{{ urlAgenda }}"
        title="Tout l'agenda"
        class="group inline-flex items-center gap-2 text-cta-dark font-semibold
-              hover:text-cta-light transition-colors duration-200
+              hover:text-cta-coral-deep transition-colors duration-200
               focus-visible:outline-none focus-visible:underline">
         {{ 'events.all'|trans }}
         <svg class="w-5 h-5 group-hover:translate-x-1 transition-transform duration-200"
@@ -26,13 +26,13 @@
                       shadow-sm hover:shadow-lg
                       border border-borderjf hover:border-cta-light/30
                       transition-all duration-300
-                      focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-cta-light/50 focus-visible:ring-offset-2">
+                      focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-cta-deep focus-visible:ring-offset-2">
                 {# Date block #}
                 <div class="flex flex-col items-center justify-center
                             w-24 sm:w-full shrink-0
                             px-4 py-5 sm:py-6
-                            bg-cta-dark text-white
-                            group-hover:bg-cta-light
+                            bg-cta-deep text-white
+                            group-hover:bg-cta-coral-deep
                             transition-colors duration-300">
                     <span class="text-3xl sm:text-4xl font-bold leading-none">
                         {% if event.getClosestUpcomingDate and event.hasMultipleDates %}

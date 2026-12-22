@@ -54,6 +54,7 @@ error:
   not_found_description: 'De pagina die u zoekt bestaat niet of heeft een ander pad genomen in de Famenne.'
   not_found_title: 'Oeps! U lijkt verdwaald'
   try_again: 'Het artikel kon niet worden opgehaald. Probeer het later opnieuw.'
+  walks: 'Wandelingen'
 events:
   all: 'Alle evenementen'
   notfound: 'Geen evenementen gevonden'
@@ -141,6 +142,11 @@ search:
 skip:
   to:
     content: 'Ga naar inhoud'
+twinning:
+  cta: 'Ontdek Leopoldsburg'
+  description: 'Marche-en-Famenne en Leopoldsburg zijn verbonden door een jumelage. Ontdek onze zusterstad en al haar troeven.'
+  new_tab: 'opent in een nieuw tabblad'
+  title: 'Zusterstad'
 url:
   back: 'Terug naar'
   back_home: 'Terug naar start'

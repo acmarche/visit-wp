@@ -5,7 +5,9 @@
   "extensions": {
     "colorMeta": {
       "cta-teal": { "role": "primary", "displayName": "Famenne Teal", "canonical": "#487f89", "tonalRamp": ["#16282c", "#21393f", "#2d4d54", "#3a646d", "#487f89", "#6f9aa3", "#9bbcc2", "#c9dde0"] },
+      "cta-teal-deep": { "role": "primary", "displayName": "Deep Teal", "canonical": "#3d6e76" },
       "cta-coral": { "role": "primary", "displayName": "Welcome Coral", "canonical": "#fd8383", "tonalRamp": ["#5a1f1f", "#7d2c2c", "#a83e3e", "#d35656", "#fd8383", "#ff9d9d", "#ffbcbc", "#ffe0e0"] },
+      "cta-coral-deep": { "role": "secondary", "displayName": "Deep Coral", "canonical": "#c34f53" },
       "cta-green": { "role": "secondary", "displayName": "Vivid Green", "canonical": "#16ba99", "tonalRamp": ["#06352b", "#094a3d", "#0c6452", "#108068", "#16ba99", "#3fd3b5", "#7ce2cd", "#bdf2e7"] },
       "patrimony": { "role": "tertiary", "displayName": "Patrimony Blue", "canonical": "#aab7d8", "tonalRamp": ["#2c3550", "#3d4a6e", "#52628f", "#7385b3", "#aab7d8", "#c2cce3", "#d8deee", "#edf0f7"] },
       "walk": { "role": "tertiary", "displayName": "Walk Green", "canonical": "#64966f", "tonalRamp": ["#1f2f23", "#2c4332", "#3c5a44", "#4e7659", "#64966f", "#86b08f", "#aecbb4", "#d6e4da"] },

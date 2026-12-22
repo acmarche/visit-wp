@@ -54,6 +54,7 @@ error:
   not_found_description: 'La page que vous recherchez n''existe pas ou a pris un autre chemin dans la Famenne.'
   not_found_title: 'Oups ! Vous semblez perdu'
   try_again: 'Impossible de récupérer l''article. Veuillez réessayer plus tard.'
+  walks: 'Balades'
 events:
   all: 'Tous les évènements'
   notfound: 'Aucun évènements trouvés'
@@ -141,6 +142,11 @@ search:
 skip:
   to:
     content: 'Aller au contenu'
+twinning:
+  cta: 'Découvrir Leopoldsburg'
+  description: 'Marche-en-Famenne et Leopoldsburg sont unies par un jumelage. Découvrez notre ville sœur et ses richesses.'
+  new_tab: 's''ouvre dans un nouvel onglet'
+  title: 'Ville jumelée'
 url:
   back: 'Retour à'
   back_home: 'Retour à l''accueil'

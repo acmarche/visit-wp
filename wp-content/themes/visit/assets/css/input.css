@@ -18,7 +18,9 @@
 
   /* Custom colors */
   --color-cta-light: #fd8383;
+  --color-cta-coral-deep: #c34f53; /* coral for fills under white text (4.6:1) */
   --color-cta-dark: #487f89;
+  --color-cta-deep: #3d6e76; /* teal for solid fills under white text (5.7:1) */
   --color-cta-hover: #fd83838c;
   --color-cta-green: #16ba99;
   --color-patrimony: #aab7d8;

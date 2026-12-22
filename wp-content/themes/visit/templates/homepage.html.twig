@@ -26,9 +26,6 @@
         </div>
     </section>
 
-    {# === VILLE DE CARACTERE: Intro section === #}
-    {% include '@Visit/homepage/_home_caractere.html.twig' %}
-
     {# === IDEAS: Trip ideas by audience === #}
     <section class="relative py-16 sm:py-20 bg-party overflow-hidden" aria-labelledby="heading-ideas">
         {# Decorative blob #}
@@ -52,6 +49,9 @@
             {% include '@Visit/homepage/_agenda.html.twig' %}
         </div>
     </section>
+
+    {# === TWINNING: Leopoldsburg sister city === #}
+    {% include '@Visit/homepage/_twinning.html.twig' %}
 
     {# === NEWSLETTER BANNER: Full-width CTA === #}
     {% include '@Visit/homepage/_newsletter.html.twig' %}
